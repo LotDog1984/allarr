@@ -7,10 +7,10 @@
 # Pin or bump the apps here. The Servarr apps (Sonarr, Radarr, Lidarr, Prowlarr) and Bazarr
 # are fetched as "latest" at build time; everything else is pinned for reproducible builds.
 ARG SEERR_VERSION=3.5.2
-ARG MAINTAINERR_VERSION=3.32.0
-ARG WIZARR_VERSION=2026.10.1
+ARG MAINTAINERR_VERSION=3.33.0
+ARG WIZARR_VERSION=2026.12.0
 ARG SABNZBD_VERSION=5.1.3
-ARG CLEANUPARR_VERSION=2.11.1
+ARG CLEANUPARR_VERSION=2.11.3
 ARG FLARESOLVERR_VERSION=3.5.2
 ARG PROFILARR_VERSION=2.3.1
 # Deno compiles Profilarr into one binary; only the build stage needs it (bump together with upstream's Dockerfile).
