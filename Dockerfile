@@ -8,9 +8,9 @@
 # are fetched as "latest" at build time; everything else is pinned for reproducible builds.
 ARG SEERR_VERSION=3.5.2
 ARG MAINTAINERR_VERSION=3.34.0
-ARG WIZARR_VERSION=2026.12.0
+ARG WIZARR_VERSION=2026.12.2
 ARG SABNZBD_VERSION=5.2.0
-ARG CLEANUPARR_VERSION=2.11.3
+ARG CLEANUPARR_VERSION=2.11.4
 ARG FLARESOLVERR_VERSION=3.5.2
 ARG PROFILARR_VERSION=2.3.1
 # Deno compiles Profilarr into one binary; only the build stage needs it (bump together with upstream's Dockerfile).
